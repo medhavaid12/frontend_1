@@ -1,0 +1,3 @@
+/*! For license information please see 609.c316cdf9.chunk.js.LICENSE.txt */
+"use strict";(self.webpackChunkleadnotes_frontend=self.webpackChunkleadnotes_frontend||[]).push([[609],{609(e,a,s){s.d(a,{auth:()=>r,googleProvider:()=>p});var t=s(232);(0,t.KO)("firebase","12.9.0","app");var n=s(456);const d={apiKey:"AIzaSyApKs010N-3r_vMQe-0RPKqCC-ZNEhStm8",authDomain:"leadnotes-90a41.firebaseapp.com",projectId:"leadnotes-90a41",storageBucket:"leadnotes-90a41.firebasestorage.app",messagingSenderId:"1094054190640",appId:"1:1094054190640:web:44bb968a81d59b6149d7f5",measurementId:"G-L4FWHCTMP1"},o=(0,t.Wp)(d),r=(0,n.xI)(o),p=new n.HF}}]);
+//# sourceMappingURL=609.c316cdf9.chunk.js.map
